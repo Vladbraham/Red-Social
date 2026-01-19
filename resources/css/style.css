@@ -1,0 +1,16 @@
+.form .avatar{
+width: 55px;
+margin-bottom: 15px;
+}
+.likes{
+    float: left;
+    padding-left: 15px;
+    padding-right: 1px;
+}
+.btn-like{
+    width: 10px;
+}
+.comments {
+    margin: 5px;
+    font-size: small;
+}
